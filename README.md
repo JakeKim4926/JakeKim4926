@@ -3,8 +3,10 @@
 </p>
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="김준섭 · Agentic Software Engineer · AI 하네스와 루프를 설계하고, 검증합니다. · Software Engineering · Harness Engineering">
+  <img src="./assets/header-light.svg" alt="김준섭 · Agentic Software Engineer · AI 하네스와 루프를 설계하고, 검증합니다. · Software Engineering · Harness Engineering">
 </picture>
 
 ## About
@@ -24,8 +26,10 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
 
 <a href="https://jake492691.notion.site/EMS-Platform-42acb69b088b8144b440f03c8684a567">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/ems-metrics-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/ems-metrics-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ems-metrics-dark.svg">
-    <img src="./assets/ems-metrics-light.svg" width="100%" alt="Software Engineering: API 응답 시간 개선 2,109ms → 134ms, 동시 요청 데이터 오류 19회 → 0회 · Harness Engineering: 과제 재실행 시 규칙 위반 31번 → 0번, 리뷰 없는 develop 직접 커밋 69건 → 0건">
+    <img src="./assets/ems-metrics-light.svg" alt="Software Engineering: API 응답 시간 개선 2,109ms → 134ms, 동시 요청 데이터 오류 19회 → 0회 · Harness Engineering: 과제 재실행 시 규칙 위반 31번 → 0번, 리뷰 없는 develop 직접 커밋 69건 → 0건">
   </picture>
 </a>
 
@@ -48,34 +52,40 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
       <code>C++20</code> <code>Qt</code> <code>SQLite</code>
     </td>
   </tr>
+  <tr>
+    <td width="45%" valign="top">
+      <!-- SageLM 이미지 예정 -->
+    </td>
+    <td width="55%" valign="top">
+      <h3><a href="https://github.com/JakeKim4926/SageLM">SageLM</a></h3>
+      <b>주문 원장 관리 및 문서 발행 자동화</b>
+      <p>35,197행의 Excel 데이터 이관 및 정합성 검증. 가상 그리드 구현, 요구사항 기반 테스트 및 릴리스 검증 체계 구축.</p>
+      <code>C++20</code> <code>MFC</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%" valign="top">
+      <!-- SageLedger 이미지 예정 -->
+    </td>
+    <td width="55%" valign="top">
+      <h3><a href="https://github.com/JakeKim4926/SageLedger">SageLedger</a></h3>
+      <b>소모임 회비 관리 및 정산 자동화</b>
+      <p>거래내역의 멱등 반영, 잔액 정합성 및 데이터 계약 검증. Pre-commit 품질 게이트를 통한 변경 검증.</p>
+      <code>Python</code> <code>TypeScript</code> <code>Cloudflare</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%" valign="top">
+      <!-- SageTaechang 이미지 예정 -->
+    </td>
+    <td width="55%" valign="top">
+      <h3><a href="https://github.com/JakeKim4926/SageTaechang">SageTaechang</a></h3>
+      <b>인쇄 업체 업무 자동화 프로그램</b>
+      <p>문서 생성 성능 개선 및 Excel 프로세스 누수 해결. 코딩 규칙·파일 배치·변경 범위를 에이전트 지침으로 명시화하고, 수동 검증 및 기술부채 추적으로 관리.</p>
+      <code>C++20</code> <code>MFC</code> <code>PowerShell</code>
+    </td>
+  </tr>
 </table>
-
-### [SageLM](https://github.com/JakeKim4926/SageLM)
-**주문 원장 관리 및 문서 발행 자동화**
-
-35,197행의 Excel 데이터 이관 및 정합성 검증.
-가상 그리드 구현, 요구사항 기반 테스트 및
-릴리스 검증 체계 구축.
-
-`C++20` `MFC` `SQLite`
-
-### [SageLedger](https://github.com/JakeKim4926/SageLedger)
-**소모임 회비 관리 및 정산 자동화**
-
-거래내역의 멱등 반영, 잔액 정합성 및
-데이터 계약 검증.
-Pre-commit 품질 게이트를 통한 변경 검증.
-
-`Python` `TypeScript` `Cloudflare`
-
-### [SageTaechang](https://github.com/JakeKim4926/SageTaechang)
-**인쇄 업체 업무 자동화 프로그램**
-
-문서 생성 성능 개선 및 Excel 프로세스 누수 해결.
-코딩 규칙·파일 배치·변경 범위를 에이전트 지침으로
-명시화하고, 수동 검증 및 기술부채 추적으로 관리.
-
-`C++20` `MFC` `PowerShell`
 
 각 저장소에서 소스코드, 아키텍처, 개발 루프와 검증 근거를 확인할 수 있습니다.
 
