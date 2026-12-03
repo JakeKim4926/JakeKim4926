@@ -6,145 +6,108 @@
 
 # 김준섭 | Agentic Software Engineer
 
-### AI 에이전트가 일관된 규칙과 검증 절차 안에서
+### AI 하네스와 루프를 설계하고, 검증합니다.
 
-### 안정적으로 개발할 수 있는 시스템을 설계합니다.
-
-<br>
-
-`Agentic Engineering` · `Android` · `Backend` · `Web` · `DevOps` · `C++` · `MFC` · `OPENCV`
+`Harness Engineering` · `System Design` · `Software Reliability`
 
 </div>
 
----
+## 엔지니어링 접근 방식
 
-## 👋 About Me
+소프트웨어를 개발하고, 프로젝트의 규모와 위험에 맞는
+AI 하네스 및 검증 루프를 설계합니다.
 
-안녕하세요. AI 코딩 에이전트에서 반복되는 **맥락 유실**, **품질의 불확실성**, **의도하지 않은 코드 변경**과 **유지보수 문제**를 하네스로 줄여가는 Agentic Software Engineer 김준섭입니다.
+| 관리 대상 | 엔지니어링 접근 방식 |
+| --- | --- |
+| **기술 부채** | 아키텍처 규칙, 변경 범위 통제, 회귀 검증 |
+| **인지 부채** | 설계 근거와 변경 이력 기록, 재현 가능한 검증 |
+| **의도 부채** | 요구사항 추적, 데이터 계약, 완료 조건 검증 |
 
-역할별 에이전트, 지속 지침, 재사용 가능한 스킬, 실행 훅과 검증 게이트를 활용해 에이전트가 충분한 맥락과 제한된 권한 안에서 작업하고, 결과를 명확한 기준으로 검증할 수 있는 개발 환경을 만들고 있습니다. 이를 통해 한 명의 개발자가 **Android·Backend·Web·배포**까지 더 넓은 범위를 안정적으로 다룰 수 있도록 합니다.
+## 대표 업무 프로젝트
 
-영상처리·Windows 프로그램·웹·백엔드·서버 운영을 경험했으며, 서로 다른 요구사항을 실제로 동작하는 프로그램으로 연결해왔습니다. 겉모습만 완성된 프로그램보다 실제 문제를 해결하는 소프트웨어를 만들고자 합니다.
+### EMS Platform
 
-<br>
+구급대원의 출동 · 응급 기록 · 병원 이송을 처리하고
+관제 · 병원 · AI 시스템과 연동하는 응급의료 플랫폼
 
----
+인수한 시스템의 Android · FastAPI 재개발, 하네스 · 루프 설계,
+배포 및 운영을 1인으로 수행했습니다.
 
-# 🚀 Current Work
+| 핵심 기술 성과 | 결과 |
+| --- | --- |
+| 외부 2초 지연 시 무관한 API 최악 응답 | 2,109ms → 134ms |
+| 이송 시작 응답 (진행 중 5건, 3회 중앙값) | 2,425ms → 610ms |
+| 동시 요청 3유형 × 20회 데이터 꼬임 | 19회 → 0회 |
+| 과거 과제 76개 재실행 시 규칙 위반 | 31번 → 0번 |
+| 배포 검증 실패 시 자동 복귀 | 병합부터 복구까지 약 2분 |
 
-## 🚑 EMS Platform
+**하네스:** 구현 · 테스트 · 리뷰 · 배포 단계 통제,
+리뷰 없는 develop 직접 커밋 69건 → 0건, 조건부 자동 롤백
 
-> 현장 대원이 사용하는 Android 앱, 관리자용 Web, FastAPI 백엔드와 배포 환경을 통합한 응급의료 현장 대응 플랫폼입니다.
+`Kotlin` `Jetpack Compose` `FastAPI` `PostgreSQL` `Docker` `Jenkins`
 
-응급 이벤트 발생부터 출동, 병원 이송, 생체징후와 디바이스 상태 관리, 외부 시스템 연동까지 하나의 흐름으로 처리합니다.
+> 업무 프로젝트로 소스코드는 비공개입니다.
+> 시스템 아키텍처, 하네스 설계 및 기술적 문제 해결 과정은
+> 상세 기술 포트폴리오에서 확인할 수 있습니다.
 
-한 명의 개발자로서 에이전틱 엔지니어링을 활용해 Android·Backend·Web 전반의 기능 개발과 시스템 통합, 검증, 배포·운영을 수행했습니다. 여러 기술 영역을 일관된 기준으로 관리하기 위해 프로젝트 전용 에이전틱 개발 하네스를 설계했습니다.
+[EMS Platform 상세 기술 포트폴리오](https://jake492691.notion.site/EMS-Platform-42acb69b088b8144b440f03c8684a567)
 
-### 🛠️ My Role & Responsibilities
+## 공개 프로젝트
 
-* Kotlin 기반 현장 대응 Android 앱 개발
-* FastAPI·PostgreSQL 기반 백엔드 API와 실시간 상태 처리 개발
-* Android 앱과 Backend 간 인증 및 데이터 계약 연동
-* React·TypeScript 기반 관리자 Web 기능 개발 및 연동
-* 응급 이벤트, 출동 단계, 차량·디바이스와 외부 시스템의 데이터 흐름 통합
-* Docker·Jenkins 기반 빌드·배포 자동화
-* 헬스체크, 장애 알림과 배포·운영 이력 관리
-* Android·Backend·Web 간 통합 테스트와 운영 환경 검증
+### [SageRemy](https://github.com/JakeKim4926/SageRemy)
 
-### 🤖 Agentic Engineering
+네이버 · 쿠팡 · CAFE24 판매자 API 매출을 한 화면에서 비교하는 macOS 우선 Qt 데스크톱 앱
 
-* Android·Backend·Web 전문 서브에이전트와 읽기 전용 리뷰 에이전트의 역할·권한 분리
-* 루트·서브프로젝트별 지속 지침과 작업별 스킬을 통한 아키텍처·진행 맥락 관리
-* 단계별 위임, worktree 격리와 실행 훅을 통한 병렬 작업 및 변경 범위 통제
-* 빌드·테스트·Contract Gate·독립 리뷰를 연결한 검증 흐름 구축
+- **엔지니어링:** 빈 날짜 · 최근 7일만 재요청하는 매출 캐시,
+  외부 API 요청 제한 및 오류 분류, macOS 글자 폭 차이 20~28% → ±4%
+- **하네스:** Implementer · Tester · Reviewer 역할 및 도구 권한 분리,
+  실패 · 반려 3회 시 중단 (병합 차단 게이트 없음)
 
-<br>
+`C++20` `Qt` `SQLite` `CMake`
 
----
+### [SageLM](https://github.com/JakeKim4926/SageLM)
 
-## 🖥️ [SageTaechang](https://github.com/JakeKim4926/SageTaechang)
+Excel 주문 원장을 SQLite로 이관하고 거래명세서 · 납품서를 자동 발행하는 프로그램
 
-> 인쇄·문서 업무에서 반복되는 엑셀 확인, 단가 조회, 문서 생성과 파일 검수를 하나의 작업 흐름으로 통합한 Windows 업무 자동화 프로그램입니다.
+- **엔지니어링:** 35,197행 이관 및 금액 대조 불일치 0건,
+  10만 행 필터링 0.46초 (개발 PC, Debug 측정)
+- **하네스:** 요구사항 ID 기반 테스트 추적,
+  Release 검증 실패 시 패키징 차단 (Hook · CI 없음)
 
-실제 고객사의 업무 절차와 요구사항을 분석하고, 프로그램 설계부터 구현, 검증과 배포까지 전체 개발 과정을 담당했습니다.
+`C++20` `MFC` `SQLite` `Excel COM`
 
-### 🛠️ My Role & Responsibilities
+### [SageLedger](https://github.com/JakeKim4926/SageLedger)
 
-* 반복 업무와 수작업 검수 구간 식별
-* C++20·MFC 기반 Windows 애플리케이션 설계 및 개발
-* UI, 비즈니스 로직과 데이터 접근 계층 분리
-* SQLite 기반 단가·사용자·정렬 기준 데이터 관리
-* PowerShell과 Office 연동을 활용한 Excel·문서 자동화
-* 미수금 내역서·납품서·견적서 생성 기능 개발
-* 기존 업무 데이터와 프로그램 결과의 정합성 검증
-* 사용자 피드백을 반영한 기능 개선과 배포
+은행 거래내역으로 검증된 장부를 만드는 소모임 회비 관리 서비스
 
-<br>
+- **엔지니어링:** 입금 단위 멱등 반영, 은행 잔액 불일치 시 저장 중단,
+  Python–TypeScript 데이터 계약 검증
+- **하네스:** 로컬 Pre-commit 품질 게이트,
+  읽기 전용 Reviewer 및 회귀 검사 지침 (PR CI 없음)
 
----
+`Python` `TypeScript` `React` `Hono` `Cloudflare Workers`
 
-# 🧰 Technologies
+### [SageTaechang](https://github.com/JakeKim4926/SageTaechang)
 
-| Category                   | Technologies                                                               |
-| -------------------------- | -------------------------------------------------------------------------- |
-| **Agentic Development**    | Claude Code                                                                |
-| **Languages**              | C++ · C# · Python · Java · Kotlin · TypeScript                             |
-| **Frameworks & Platforms** | MFC · Win32 · .NET Desktop · Android · FastAPI · Spring Boot · React · Vue |
-| **Data & Infrastructure**  | PostgreSQL · MySQL · SQLite · Docker · Jenkins · Linux                     |
-| **Computer Vision**        | OpenCV                                                                     |
+인쇄 업체의 문서 생성 및 법인별 단가 관리 업무 자동화 프로그램
 
-<br>
+- **엔지니어링:** Excel 프로세스 누수로 12초까지 늘던 문서 생성을 4초대로 복구,
+  메인 View 1,873줄 → 302줄
+- **하네스:** 변경 범위 지침, 수동 검증,
+  변경 이력 및 기술부채 기록 (자동 게이트 없음)
 
----
+`C++20` `MFC` `SQLite` `PowerShell`
 
-# 🤖 How I Engineer with Agents
+각 저장소에서 실제 소스코드, 시스템 아키텍처,
+개발 루프 및 검증 근거를 확인할 수 있습니다.
 
-<div align="center">
+## 핵심 기술
 
-### 목표·계약 정의 → 역할별 서브에이전트 구현 → 자동 검증
-
-### → 읽기 전용 리뷰 → 배포·운영 결과 환류
-
-</div>
-
-에이전트에게 더 많은 자율성을 주기보다 **역할·맥락·권한과 검증의 경계**를 먼저 설계합니다.
-
-### 🧠 맥락 유실 방지
-
-`CLAUDE.md`에 공통 규칙과 아키텍처를 고정하고, 스킬에 적용 조건·기준 문서·실행 절차와 검증 방법을 담아 각 서브에이전트에 작업에 필요한 맥락을 전달합니다.
-
-### 🎯 품질의 비결정성 방지
-
-에이전트의 결과가 매번 동일하지 않다는 점을 전제로, Android·Backend·Web별 코드 규칙과 테스트 절차를 스킬로 표준화합니다. 또한 빌드·테스트·계약 검증과 독립적인 코드 리뷰를 모든 작업의 완료 조건으로 적용합니다.
-
-### 🛡️ 코드 파괴 방지
-
-메인 에이전트가 작업을 Android·Backend·Web 단위로 나누어 전문 서브에이전트에 위임하고, 각 에이전트의 담당 경로와 도구 권한을 제한합니다. 사전 실행 훅과 Git 훅으로 작업 범위 밖의 수정과 위험한 변경을 검사합니다.
-
-### 🔄 유지보수성 확보
-
-작업 과정에서 확정된 아키텍처와 규칙을 재사용 스킬과 지속적으로 갱신되는 체크리스트로 관리하고, 문서 동기화·이슈·기술부채 기록에 검증 및 운영 결과를 반영합니다.
-
-<br>
-
----
-
-# 🧩 Algorithm Practice
-
-* **[Algorithm_CPP](https://github.com/JakeKim4926/Algorithm_CPP)**
-  C++ 기반 알고리즘과 자료구조 문제 풀이
-
-* **[Algorithm](https://github.com/JakeKim4926/Algorithm)**
-  Java 기반 알고리즘 문제 풀이 기록
-
-<br>
-
----
-
-<div align="center">
-
-### 사람들에게 도움이 되는 안정적인 프로그램을 만드는 것,
-
-### 그것이 제가 추구하는 개발입니다.
-
-</div>
+| 분야 | 기술 및 역량 |
+| --- | --- |
+| Agentic Development | Claude Code |
+| Languages | C++, C#, Python, Java, Kotlin, TypeScript |
+| Backend & Data | FastAPI, Spring Boot, PostgreSQL, SQLite, MySQL |
+| Application | Android, Jetpack Compose, Qt, MFC, Win32, .NET Desktop, React, Vue |
+| Infrastructure | Docker, Jenkins, GitHub Actions, Cloudflare, Linux |
+| Computer Vision | OpenCV |
