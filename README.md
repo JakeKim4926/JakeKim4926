@@ -2,17 +2,10 @@
   <b>한국어</b> | <a href="./README.en.md">English</a>
 </p>
 
-<div align="center">
-
-# 김준섭
-
-### Agentic Software Engineer
-
-AI 하네스와 루프를 설계하고, 검증합니다.
-
-`Software Engineering` · `Harness Engineering`
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="김준섭 · Agentic Software Engineer · AI 하네스와 루프를 설계하고, 검증합니다. · Software Engineering · Harness Engineering">
+</picture>
 
 ## About
 
@@ -29,28 +22,12 @@ AI 하네스와 루프를 설계하고, 검증합니다.
 
 Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · 운영을 1인으로 수행했습니다.
 
-<table>
-  <tr>
-    <th width="50%">Software Engineering</th>
-    <th width="50%">Harness Engineering</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      API 응답 시간 개선<br>
-      <b>2,109ms → 134ms</b>
-      <br><br>
-      동시 요청 데이터 오류<br>
-      <b>19회 → 0회</b>
-    </td>
-    <td valign="top">
-      과제 재실행 시 규칙 위반<br>
-      <b>31번 → 0번</b>
-      <br><br>
-      리뷰 없는 develop 직접 커밋<br>
-      <b>69건 → 0건</b>
-    </td>
-  </tr>
-</table>
+<a href="https://jake492691.notion.site/EMS-Platform-42acb69b088b8144b440f03c8684a567">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ems-metrics-dark.svg">
+    <img src="./assets/ems-metrics-light.svg" width="100%" alt="Software Engineering: API 응답 시간 개선 2,109ms → 134ms, 동시 요청 데이터 오류 19회 → 0회 · Harness Engineering: 과제 재실행 시 규칙 위반 31번 → 0번, 리뷰 없는 develop 직접 커밋 69건 → 0건">
+  </picture>
+</a>
 
 `Kotlin` `Jetpack Compose` `FastAPI` `PostgreSQL` `Docker` `Jenkins`
 
@@ -58,14 +35,20 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
 
 ## Selected Projects
 
-### [SageRemy](https://github.com/JakeKim4926/SageRemy)
-**쇼핑몰 통합 매출 분석 프로그램**
-
-Windows 전용 MFC 앱을 Qt로 이식해 macOS에 배포, 외부 API 통합 및
-매출 캐시 최적화. 구현·테스트·리뷰 에이전트를
-분리한 개발 루프 적용.
-
-`C++20` `Qt` `SQLite`
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://github.com/JakeKim4926/SageRemy"><img src="./assets/projects/sageremy-dashboard.png" width="100%" alt="SageRemy 매출 대시보드 화면 (내장 데모 데이터)"></a>
+      <br><sub>내장 데모 데이터 화면</sub>
+    </td>
+    <td width="55%" valign="top">
+      <h3><a href="https://github.com/JakeKim4926/SageRemy">SageRemy</a></h3>
+      <b>쇼핑몰 통합 매출 분석 프로그램</b>
+      <p>Windows 전용 MFC 앱을 Qt로 이식해 macOS에 배포, 외부 API 통합 및 매출 캐시 최적화. 구현·테스트·리뷰 에이전트를 분리한 개발 루프 적용.</p>
+      <code>C++20</code> <code>Qt</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
 
 ### [SageLM](https://github.com/JakeKim4926/SageLM)
 **주문 원장 관리 및 문서 발행 자동화**
