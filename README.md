@@ -10,7 +10,7 @@
 
 AI 하네스와 루프를 설계하고, 검증합니다.
 
-`Software Engineering` · `Harness Engineering` · `Reliability`
+`Software Engineering` · `Harness Engineering`
 
 </div>
 
@@ -58,52 +58,41 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
 
 ## Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JakeKim4926/SageRemy">SageRemy</a></h3>
-      <b>Multi-Agent Engineering</b><br>
-      쇼핑몰 통합 매출 분석 앱
-      <br><br>
-      <b>개발</b> MFC → Qt 6 이식 · 외부 API 통합 · 매출 캐시<br>
-      <b>하네스</b> 역할별 에이전트 분리 · 반복 상한
-      <br><br>
-      <code>C++20</code> <code>Qt</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JakeKim4926/SageLM">SageLM</a></h3>
-      <b>Requirements-driven Engineering</b><br>
-      주문 원장 이관 및 문서 자동화
-      <br><br>
-      <b>개발</b> 35,197행 데이터 이관 · 가상 그리드<br>
-      <b>하네스</b> 요구사항 ID 추적 · 릴리스 게이트
-      <br><br>
-      <code>C++20</code> <code>MFC</code> <code>SQLite</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JakeKim4926/SageLedger">SageLedger</a></h3>
-      <b>Data Integrity Engineering</b><br>
-      회비 관리 및 정산 자동화
-      <br><br>
-      <b>개발</b> 멱등 반영 · 잔액 정합성<br>
-      <b>하네스</b> Pre-commit 게이트 · 데이터 계약 검증
-      <br><br>
-      <code>Python</code> <code>TypeScript</code> <code>Cloudflare</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JakeKim4926/SageTaechang">SageTaechang</a></h3>
-      <b>Refactoring &amp; Performance</b><br>
-      인쇄 업체 업무 자동화
-      <br><br>
-      <b>개발</b> View 1,873줄 → 302줄 · 문서 생성 성능 개선<br>
-      <b>하네스</b> 변경 범위 관리 · 기술부채 추적
-      <br><br>
-      <code>C++20</code> <code>MFC</code> <code>PowerShell</code>
-    </td>
-  </tr>
-</table>
+### [SageRemy](https://github.com/JakeKim4926/SageRemy)
+**쇼핑몰 통합 매출 분석 프로그램**
+
+Windows 전용 MFC 앱을 Qt로 이식해 macOS에 배포, 외부 API 통합 및
+매출 캐시 최적화. 구현·테스트·리뷰 에이전트를
+분리한 개발 루프 적용.
+
+`C++20` `Qt` `SQLite`
+
+### [SageLM](https://github.com/JakeKim4926/SageLM)
+**주문 원장 관리 및 문서 발행 자동화**
+
+35,197행의 Excel 데이터 이관 및 정합성 검증.
+가상 그리드 구현, 요구사항 기반 테스트 및
+릴리스 검증 체계 구축.
+
+`C++20` `MFC` `SQLite`
+
+### [SageLedger](https://github.com/JakeKim4926/SageLedger)
+**소모임 회비 관리 및 정산 자동화**
+
+거래내역의 멱등 반영, 잔액 정합성 및
+데이터 계약 검증.
+Pre-commit 품질 게이트를 통한 변경 검증.
+
+`Python` `TypeScript` `Cloudflare`
+
+### [SageTaechang](https://github.com/JakeKim4926/SageTaechang)
+**인쇄 업체 업무 자동화 프로그램**
+
+문서 생성 성능 개선 및 Excel 프로세스 누수 해결.
+코딩 규칙·파일 배치·변경 범위를 에이전트 지침으로
+명시화하고, 수동 검증 및 기술부채 추적으로 관리.
+
+`C++20` `MFC` `PowerShell`
 
 각 저장소에서 소스코드, 아키텍처, 개발 루프와 검증 근거를 확인할 수 있습니다.
 
