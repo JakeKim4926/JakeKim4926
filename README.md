@@ -42,7 +42,7 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
 <table>
   <tr>
     <td width="45%" valign="top">
-      <a href="https://github.com/JakeKim4926/SageRemy"><img src="./assets/projects/sageremy-dashboard.png" width="100%" alt="SageRemy 매출 대시보드 화면 (내장 데모 데이터)"></a>
+      <a href="https://github.com/JakeKim4926/SageRemy"><img src="./assets/projects/sageremy-dashboard-16x9.png" width="100%" alt="SageRemy 매출 대시보드 화면 (내장 데모 데이터)"></a>
       <br><sub>내장 데모 데이터 화면</sub>
     </td>
     <td width="55%" valign="top">
@@ -54,7 +54,7 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
   </tr>
   <tr>
     <td width="45%" valign="top">
-      <a href="https://github.com/JakeKim4926/SageLM"><img src="./assets/projects/sagelm-ledger.png" width="100%" alt="SageLM 원장 화면"></a>
+      <a href="https://github.com/JakeKim4926/SageLM"><img src="./assets/projects/sagelm-ledger-16x9.png" width="100%" alt="SageLM 원장 화면"></a>
       <br><sub>원장 화면</sub>
     </td>
     <td width="55%" valign="top">
@@ -66,7 +66,7 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
   </tr>
   <tr>
     <td width="45%" valign="top">
-      <a href="https://github.com/JakeKim4926/SageLedger"><img src="./assets/projects/sageledger-web.png" width="100%" alt="SageLedger 웹 개인 입금 내역 화면 (예시 데이터)"></a>
+      <a href="https://github.com/JakeKim4926/SageLedger"><img src="./assets/projects/sageledger-web-16x9.png" width="100%" alt="SageLedger 웹 개인 입금 내역 화면 (예시 데이터)"></a>
       <br><sub>예시 데이터 화면</sub>
     </td>
     <td width="55%" valign="top">
@@ -78,7 +78,7 @@ Android · Backend 재개발, 시스템 통합, 하네스 설계와 배포 · �
   </tr>
   <tr>
     <td width="45%" valign="top">
-      <a href="https://github.com/JakeKim4926/SageTaechang"><img src="./assets/projects/sagetaechang-price-calc.png" width="100%" alt="SageTaechang 단가 계산 화면 (예시 데이터)"></a>
+      <a href="https://github.com/JakeKim4926/SageTaechang"><img src="./assets/projects/sagetaechang-price-calc-16x9.png" width="100%" alt="SageTaechang 단가 계산 화면 (예시 데이터)"></a>
       <br><sub>예시 데이터 화면</sub>
     </td>
     <td width="55%" valign="top">
