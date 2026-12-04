@@ -7,7 +7,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-en-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/header-en-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-en-dark.svg">
-  <img src="./assets/header-en-light.svg" alt="Junseop Kim · Agentic Software Engineer · I design and verify AI harnesses and loops. · Software Engineering · Harness Engineering">
+  <img src="./assets/header-en-light.svg" alt="Junseob Kim · Agentic Software Engineer · I design and verify AI harnesses and loops. · Software Engineering · Harness Engineering">
 </picture>
 </p>
 
