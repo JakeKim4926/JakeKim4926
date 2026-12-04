@@ -27,7 +27,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/ems-metrics-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/ems-metrics-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ems-metrics-dark.svg">
-  <a href="https://jake492691.notion.site/EMS-Platform-42acb69b088b8144b440f03c8684a567"><img src="./assets/ems-metrics-light.svg" alt="외부 시스템 2초 지연 시 무관한 API 최대 응답 2,109ms에서 134ms, 동시 요청 3유형 각 20회 재현 시 유형마다 정합성 위반 19회에서 0회, 과거 과제 76개 재실행 시 새 규칙 위반이 남은 실행 31회에서 0회, 검토 없이 develop에 들어간 커밋 69건에서 0건"></a>
+  <img src="./assets/ems-metrics-light.svg" alt="외부 시스템 2초 지연 시 무관한 API 최대 응답 2,109ms에서 134ms, 동시 요청 3유형 각 20회 재현 시 유형마다 정합성 위반 19회에서 0회, 과거 과제 76개 재실행 시 새 규칙 위반이 남은 실행 31회에서 0회, 검토 없이 develop에 들어간 커밋 69건에서 0건">
 </picture>
 </p>
 
@@ -39,43 +39,47 @@
 
 실제로 쓰이고 있는 프로그램입니다. 모두 Claude Code로 개발했고, 프로젝트마다 하네스 구성이 다릅니다.
 
-### [SageLedger](https://github.com/JakeKim4926/SageLedger) — 소모임 회비 장부 서비스
+### [SageLedger](https://github.com/JakeKim4926/SageLedger) — 회비 장부 서비스
 
 `Python` `TypeScript` `React` `Hono` `Cloudflare Workers`
 
-모임통장 거래내역으로 회비 장부를 만들고, 회원이 웹에서 확인하는 서비스입니다.  
-**실데이터 보호와 데이터 계약** — 실제 은행 거래내역을 다루므로 pre-commit 훅으로 개인정보·비밀값 커밋을 막고, Python과 TypeScript가 공유하는 데이터 규격은 변경 절차 스킬과 양쪽 규격 테스트로 묶었습니다.
+<table>
+<tr><td width="72" valign="top"><b>서비스</b></td><td>모임통장 거래내역으로 회비 장부를 만들고, 회원이 웹에서 확인하는 서비스입니다.</td></tr>
+<tr><td width="72" valign="top"><b>하네스</b></td><td><b>실데이터 보호와 데이터 계약</b><br>실제 은행 거래내역을 다루므로 pre-commit 훅으로 개인정보·비밀값 커밋을 막고, Python과 TypeScript가 공유하는 데이터 규격은 변경 절차 스킬과 양쪽 규격 테스트로 묶었습니다.</td></tr>
+</table>
 
-<a href="https://github.com/JakeKim4926/SageLedger"><img width="360" src="./assets/projects/sageledger-web-16x9.png" alt="SageLedger 웹 개인 입금 내역 화면 (예시 데이터)"></a>
+---
 
-### [SageRemy](https://github.com/JakeKim4926/SageRemy) — 쇼핑몰 통합 매출 분석 앱
+### [SageRemy](https://github.com/JakeKim4926/SageRemy) — 통합 매출 분석 앱
 
 `C++20` `Qt 6` `CMake` `SQLite`
 
-네이버·쿠팡·CAFE24 매출을 한 화면에서 비교하는 macOS 앱으로, Windows MFC 앱을 Qt 6로 옮겨 고객사에 배포했습니다.  
-**역할별 서브에이전트와 컴파일러 강제** — 테스터는 코드를 고치지 않고 리뷰어는 읽기·검색 도구만 쓰도록 서브에이전트를 나눴고, 계층 규칙은 CMake 타깃으로 나눠 어기면 컴파일 오류가 나게 했습니다.
+<table>
+<tr><td width="72" valign="top"><b>서비스</b></td><td>네이버·쿠팡·CAFE24 매출을 한 화면에서 비교하는 macOS 앱으로, Windows MFC 앱을 Qt 6로 옮겨 고객사에 배포했습니다.</td></tr>
+<tr><td width="72" valign="top"><b>하네스</b></td><td><b>역할별 서브에이전트와 컴파일러 강제</b><br>테스터는 코드를 고치지 않고 리뷰어는 읽기·검색 도구만 쓰도록 서브에이전트를 나눴고, 계층 규칙은 CMake 타깃으로 나눠 어기면 컴파일 오류가 나게 했습니다.</td></tr>
+</table>
 
-<a href="https://github.com/JakeKim4926/SageRemy"><img width="360" src="./assets/projects/sageremy-dashboard-16x9.png" alt="SageRemy 매출 대시보드 (내장 데모 데이터)"></a>
+---
 
-### [SageLM](https://github.com/JakeKim4926/SageLM) — 주문 원장 관리와 문서 발행 자동화
+### [SageLM](https://github.com/JakeKim4926/SageLM) — 주문 원장 관리
 
 `C++20` `MFC` `SQLite` `Excel COM`
 
-시약 납품 업체의 엑셀 주문 원장을 DB로 옮기고, 거래명세서·납품서 발행을 자동화한 Windows 앱입니다.  
-**요구사항 추적과 릴리스 게이트** — 고객사 규칙마다 ID를 붙여 테스트 이름에 넣고 미결 질문이 걸린 단계는 시작하지 않으며, 검증 스크립트가 실패하면 배포 묶음을 만들지 않습니다.
+<table>
+<tr><td width="72" valign="top"><b>서비스</b></td><td>시약 납품 업체의 엑셀 주문 원장을 DB로 옮기고, 거래명세서·납품서 발행을 자동화한 Windows 앱입니다.</td></tr>
+<tr><td width="72" valign="top"><b>하네스</b></td><td><b>요구사항 추적과 릴리스 게이트</b><br>고객사 규칙마다 ID를 붙여 테스트 이름에 넣고 미결 질문이 걸린 단계는 시작하지 않으며, 검증 스크립트가 실패하면 배포 묶음을 만들지 않습니다.</td></tr>
+</table>
 
-<a href="https://github.com/JakeKim4926/SageLM"><img width="360" src="./assets/projects/sagelm-ledger-16x9.png" alt="SageLM 원장 화면 (가상 데이터)"></a>
+---
 
-### [SageTaechang](https://github.com/JakeKim4926/SageTaechang) — 인쇄 업체 문서 발행과 단가 관리 도구
+### [SageTaechang](https://github.com/JakeKim4926/SageTaechang) — 인쇄 문서 발행
 
 `C++20` `MFC` `SQLite` `PowerShell`
 
-인쇄 업체의 미수금 내역서·납품서·견적서 발행과 법인별 단가 관리를 자동화한 Windows 도구입니다.  
-**지침과 수동 검증 기록** — 자동 테스트가 없는 코드베이스라 승인 전 코드 작성과 추측값을 지침으로 막고, 빌드·화면 확인 결과는 병합 기록에, 범위 밖 위험은 기술부채 로그에 남깁니다.
-
-<a href="https://github.com/JakeKim4926/SageTaechang"><img width="360" src="./assets/projects/sagetaechang-price-calc-16x9.png" alt="SageTaechang 단가 계산 화면 (예시 데이터)"></a>
-
-<sub>화면은 모두 데모 또는 가상 데이터입니다.</sub>
+<table>
+<tr><td width="72" valign="top"><b>서비스</b></td><td>인쇄 업체의 미수금 내역서·납품서·견적서 발행과 법인별 단가 관리를 자동화한 Windows 도구입니다.</td></tr>
+<tr><td width="72" valign="top"><b>하네스</b></td><td><b>지침과 수동 검증 기록</b><br>자동 테스트가 없는 코드베이스라 승인 전 코드 작성과 추측값을 지침으로 막고, 빌드·화면 확인 결과는 병합 기록에, 범위 밖 위험은 기술부채 로그에 남깁니다.</td></tr>
+</table>
 
 ## 기술 스택
 
