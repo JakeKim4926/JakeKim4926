@@ -14,8 +14,6 @@
 **개발자의 판단을 AI가 실행할 수 있는 기준으로 만듭니다.**  
 응급의료 플랫폼(Android, FastAPI)을 AI 에이전트와 혼자 재개발해 운영하며, 그 과정을 통제하는 하네스와 루프를 설계했습니다.
 
-[Email](mailto:jakekim1915@gmail.com) · [Notion 포트폴리오](https://jake492691.notion.site/2d2cb69b088b806b897bf9cd969d5f2c)
-
 ## 대표 프로젝트
 
 ### EMS Platform — 응급의료 통합 플랫폼
