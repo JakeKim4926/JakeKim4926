@@ -87,27 +87,27 @@
 ## 기술 스택
 
 **AI 개발**  
-![Claude Code](https://img.shields.io/badge/Claude%20Code-334155?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](./assets/badges/claude-code.svg)
 
 **Backend**  
-![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-334155?style=flat-square&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white)
+![Python](./assets/badges/python.svg)
+![FastAPI](./assets/badges/fastapi.svg)
+![PostgreSQL](./assets/badges/postgresql.svg)
+![Java](./assets/badges/java.svg)
+![Spring Boot](./assets/badges/spring-boot.svg)
+![MySQL](./assets/badges/mysql.svg)
 
 **Android**  
-![Kotlin](https://img.shields.io/badge/Kotlin-334155?style=flat-square&logo=kotlin&logoColor=white)
+![Kotlin](./assets/badges/kotlin.svg)
 
 **DevOps**  
-![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-334155?style=flat-square&logo=jenkins&logoColor=white)
+![Docker](./assets/badges/docker.svg)
+![Jenkins](./assets/badges/jenkins.svg)
 
 **Desktop·Vision**  
-![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-334155?style=flat-square&logo=qt&logoColor=white)
-![MFC](https://img.shields.io/badge/MFC-334155?style=flat-square)
-![C#](https://img.shields.io/badge/C%23-334155?style=flat-square&logo=dotnet&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-334155?style=flat-square&logo=opencv&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
+![C++](./assets/badges/cpp.svg)
+![Qt](./assets/badges/qt.svg)
+![MFC](./assets/badges/mfc.svg)
+![C#](./assets/badges/csharp.svg)
+![OpenCV](./assets/badges/opencv.svg)
+![SQLite](./assets/badges/sqlite.svg)
